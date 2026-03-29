@@ -1,23 +1,23 @@
-import { BrowserRouter as Router, Routes, Route } from "react-router-dom";
+import { useState } from "react";
 import ProductList from "./components/ProductList";
-import CartItem from "./components/CartItem";
-import AboutUs from "./components/AboutUs";
 
 function App() {
+  const [showPlants, setShowPlants] = useState(false);
+
   return (
-    <Router>
-      <Routes>
-        <Route path="/" element={
-          <div className="landing">
-            <h1>Paradise Nursery 🌿</h1>
-            <a href="/plants">Get Started</a>
-          </div>
-        } />
-        <Route path="/plants" element={<ProductList />} />
-        <Route path="/cart" element={<CartItem />} />
-        <Route path="/about" element={<AboutUs />} />
-      </Routes>
-    </Router>
+    <div className="background-image">
+      {!showPlants ? (
+        <div>
+          <h1>Paradise Nursery 🌿</h1>
+
+          <button onClick={() => setShowPlants(true)}>
+            Get Started
+          </button>
+        </div>
+      ) : (
+        <ProductList />
+      )}
+    </div>
   );
 }
 

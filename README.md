@@ -1,9 +1,9 @@
 # Paradise Nursery 🌿
 
-An online plant shopping app built using React and Redux.
+An online plant shopping application built using React and Redux.
 
 ## Features
-- Browse plants
+- Browse plants by categories
 - Add to cart
-- Manage cart
-- Dynamic pricing
+- Update cart quantity
+- Dynamic total calculation
